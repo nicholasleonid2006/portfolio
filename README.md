@@ -9,28 +9,28 @@ Built with HTML, CSS, and vanilla JavaScript. No frameworks, dependencies, or bu
 
 I'm Nicholas Leonid, a Computer Science student at BINUS University interested in artificial intelligence, machine learning, and software development.
 
-I enjoy building practical applications, developing machine learning models, and exploring how technology can solve real-world problems.
+I enjoy building practical applications, developing machine learning models, and exploring how technology can solve real world problems.
 
 I'm currently open to AI/ML and software development internship opportunities in Indonesia.
 
 ## Portfolio Sections
 
-- **About** — Introduction and professional background.
-- **Experience** — My professional and academic experience.
-- **Projects** — Selected projects and technical work.
-- **Skills** — Programming languages, tools, and technologies.
-- **Process** — My approach to building and developing projects.
-- **FAQ** — Frequently asked questions.
+- **About** - Introduction and professional background.
+- **Experience** - My professional and academic experience.
+- **Projects** - Selected projects and technical work.
+- **Skills** - Programming languages, tools, and technologies.
+- **Process** - My approach to building and developing projects.
+- **FAQ** - Frequently asked questions.
 
 ## Featured Projects
 
 Some of my projects include:
 
-- **Academic GPA Predictor** — Machine learning project focused on academic performance prediction.
-- **ASL Detection** — Computer vision project for American Sign Language detection.
-- **Facial Emotion Recognition** — Machine learning research and emotion recognition.
-- **HealthFlow App** — Fullstack application project.
-- **Indonesian Text Summarizer** — Natural language processing project for Indonesian text summarization.
+- **Academic GPA Predictor** - Machine learning project focused on academic performance prediction.
+- **ASL Detection** - Computer vision project for American Sign Language detection.
+- **Facial Emotion Recognition** - Machine learning research and emotion recognition.
+- **HealthFlow App** - Fullstack application project.
+- **Indonesian Text Summarizer** - Natural language processing project for Indonesian text summarization.
 
 Explore the portfolio for more details and project links.
 
