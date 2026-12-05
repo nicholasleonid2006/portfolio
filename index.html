@@ -1,1176 +1,790 @@
 <!doctype html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nicholas Leonid | AI & Fullstack Developer</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nicholas Leonid | AI and fullstack developer</title>
+    <meta
+      name="description"
+      content="Computer Science student at BINUS University building ML models and fullstack apps. Open to AI/ML and application development internships in Indonesia."
+    />
+    <meta name="theme-color" content="#fdfcf8" />
+    <meta name="author" content="Nicholas Leonid" />
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              brand: {
-                50: "#f0fdfa",
-                100: "#ccfbf1",
-                400: "#2dd4bf",
-                500: "#14b8a6",
-                600: "#0d9488",
-                900: "#134e4a",
-                accent: "#06b6d4",
-              },
-              dark: {
-                bg: "#090a0f",
-                card: "#11131e",
-                border: "rgba(255, 255, 255, 0.08)",
-                hover: "rgba(255, 255, 255, 0.12)",
-              },
-            },
-            fontFamily: {
-              sans: ["Inter", "sans-serif"],
-              mono: ["JetBrains Mono", "monospace"],
-            },
-          },
-        },
-      };
-    </script>
+    <!-- Social sharing. After you deploy, change og:image to the full https:// address of assets/og.png -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Nicholas Leonid | AI and fullstack developer"
+    />
+    <meta
+      property="og:description"
+      content="Machine learning models and fullstack applications, built end to end. Open to internships in Indonesia."
+    />
+    <meta property="og:image" content="assets/og.png" />
+    <meta
+      property="og:image:alt"
+      content="Nicholas Leonid, AI and fullstack developer"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
 
-    <!-- Google Fonts & FontAwesome -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"
     />
+    <link rel="stylesheet" href="assets/styles.css" />
 
-    <style>
-      body {
-        font-family: "Inter", sans-serif;
-        background-color: #08090d;
-        color: #e2e8f0;
-        overflow-x: hidden;
-      }
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
 
-      .glass-card {
-        background: rgba(17, 19, 30, 0.75);
-        backdrop-filter: blur(16px);
-        -webkit-backdrop-filter: blur(16px);
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nicholas Leonid",
+        "jobTitle": "Computer Science undergraduate",
+        "email": "mailto:nicholasleonid@gmail.com",
+        "telephone": "+6281293051709",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Jakarta",
+          "addressCountry": "ID"
+        },
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "BINUS University"
+        },
+        "knowsAbout": [
+          "Machine learning",
+          "Computer vision",
+          "Natural language processing",
+          "Fullstack web development"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/nicholas-leonid-361789326",
+          "https://github.com/nicholasleonid2006"
+        ]
       }
-
-      .glass-card:hover {
-        border-color: rgba(6, 182, 212, 0.35);
-        box-shadow: 0 10px 30px -10px rgba(6, 182, 212, 0.15);
-        transform: translateY(-2px);
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which internships are you looking for?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "I am looking for AI and machine learning internships and application development internships, both at Indonesian companies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where are you based?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "I live in Jakarta, Indonesia, and I study Computer Science at BINUS University."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When are you available?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Email me the internship dates and working format, and I will reply with my availability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do you work with?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On the machine learning side I use PyTorch, TensorFlow, scikit learn, OpenCV, MediaPipe, and Hugging Face. On the application side I use React, Node.js, Tailwind CSS, and Supabase."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I see your certifications, demos, and screenshots?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "My certifications are on my LinkedIn profile. Live demos, screenshots, and source code are in each project’s GitHub repository."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Have you worked in a team?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. I mentor first year students at BINUS as a Freshmen Leader, and as an Activist MCB I negotiated sponsorship terms with brands such as Skintific, Garnier, Wardah, and MakeOver."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the best way to reach you?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Email works best at nicholasleonid@gmail.com. You can also message me on LinkedIn."
+            }
+          }
+        ]
       }
-
-      .glass-nav {
-        background: rgba(8, 9, 13, 0.85);
-        backdrop-filter: blur(20px);
-        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-      }
-
-      .accent-glow {
-        box-shadow: 0 0 25px rgba(6, 182, 212, 0.25);
-      }
-
-      .text-gradient {
-        background: linear-gradient(
-          135deg,
-          #ffffff 30%,
-          #a5f3fc 70%,
-          #06b6d4 100%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-      }
-
-      /* Custom scrollbar */
-      ::-webkit-scrollbar {
-        width: 6px;
-      }
-      ::-webkit-scrollbar-track {
-        background: #08090d;
-      }
-      ::-webkit-scrollbar-thumb {
-        background: #1e293b;
-        border-radius: 3px;
-      }
-      ::-webkit-scrollbar-thumb:hover {
-        background: #06b6d4;
-      }
-
-      /* Pulse Dot Effect */
-      .status-pulse {
-        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
-        animation: pulse-ring 2s infinite cubic-bezier(0.66, 0, 0, 1);
-      }
-      @keyframes pulse-ring {
-        to {
-          box-shadow: 0 0 0 10px rgba(34, 197, 94, 0);
-        }
-      }
-    </style>
+    </script>
   </head>
-  <body
-    class="min-h-screen selection:bg-cyan-500/30 selection:text-cyan-200 relative"
-  >
-    <nav
-      class="fixed top-0 left-0 right-0 z-50 glass-nav px-4 lg:px-12 py-3.5 flex items-center justify-between"
-    >
-      <a href="#" class="flex items-center gap-3 group">
-        <div
-          class="w-9 h-9 rounded-xl bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center font-bold text-slate-950 font-mono shadow-md group-hover:scale-105 transition-transform"
-        >
-          NL
-        </div>
-        <div>
-          <span
-            class="font-bold tracking-tight text-white block text-sm leading-none"
-            >NICHOLAS LEONID</span
-          >
-          <span class="text-[10px] text-cyan-400/80 font-mono"
-            >CS @ BINUS UNIVERSITY</span
-          >
-        </div>
-      </a>
 
-      <!-- Nav Links -->
-      <div
-        class="hidden md:flex items-center gap-6 text-xs font-mono text-slate-400"
-      >
-        <a href="#about" class="hover:text-cyan-400 transition-colors"
-          >/01. ABOUT</a
+  <body class="body-3">
+    <a class="skip-link button-sm" href="#main">Skip to content</a>
+
+    <header>
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-brand title-3" href="#top">Introduction</a>
+        <div class="nav-links">
+          <a class="nav-link title-4" href="#projects" data-nav>Projects</a>
+          <a class="nav-link title-4" href="#experience" data-nav>Background</a>
+          <a class="nav-link title-4" href="#skills" data-nav>Skills</a>
+          <a class="nav-link title-4" href="#faq" data-nav>FAQ</a>
+        </div>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-panel"
+          aria-label="Open menu"
         >
-        <a href="#projects" class="hover:text-cyan-400 transition-colors"
-          >/02. PROJECTS</a
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+
+      <div class="menu-panel" id="menu-panel">
+        <a
+          class="menu-item menu-link heading-5"
+          style="--i: 0"
+          href="#projects"
+          data-nav
+          >Projects</a
         >
-        <a href="#experience" class="hover:text-cyan-400 transition-colors"
-          >/03. EXPERIENCE</a
+        <a class="menu-item menu-link heading-5" style="--i: 1" href="#process"
+          >How I work</a
         >
-        <a href="#skills" class="hover:text-cyan-400 transition-colors"
-          >/04. SKILLS</a
+        <a
+          class="menu-item menu-link heading-5"
+          style="--i: 2"
+          href="#experience"
+          data-nav
+          >Background</a
         >
+        <a
+          class="menu-item menu-link heading-5"
+          style="--i: 3"
+          href="#skills"
+          data-nav
+          >Skills</a
+        >
+        <a
+          class="menu-item menu-link heading-5"
+          style="--i: 4"
+          href="#faq"
+          data-nav
+          >FAQ</a
+        >
+        <a
+          class="menu-item menu-cta btn btn-primary button-md"
+          style="--i: 5"
+          href="mailto:nicholasleonid@gmail.com?subject=Internship%20interview"
+        >
+          <i class="ph ph-envelope-simple" aria-hidden="true"></i>
+          Email me about an internship
+        </a>
       </div>
+    </header>
 
-      <!-- Right Quick Actions -->
-      <div class="flex items-center gap-3"></div>
-    </nav>
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-inner">
+              <p class="eyebrow eyebrow-dot caption-3 reveal">
+                COMPUTER SCIENCE · AI/ML · APPLICATION DEVELOPMENT
+              </p>
 
-    <main class="max-w-6xl mx-auto px-4 lg:px-8 pt-28 pb-20 space-y-24">
-      <!-- Hero Section -->
-      <section id="about" class="space-y-8 relative">
-        <!-- Background Ambient Glow -->
-        <div
-          class="absolute -top-12 -left-12 w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl -z-10 pointer-events-none"
-        ></div>
+              <h1 class="hero-title heading-1 reveal">
+                <span class="line">Nicholas</span>
+                <span class="line accent">Leonid.</span>
+              </h1>
 
-        <!-- Active Status Badge -->
-        <div
-          class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-slate-800 text-xs text-slate-300 font-mono"
-        >
-          <span
-            class="w-2.5 h-2.5 rounded-full bg-emerald-500 status-pulse"
-          ></span>
-          <span>Open for Fullstack AI & ML Internships / Tech Roles</span>
-        </div>
+              <p class="hero-sub body-3 reveal">
+                I’m a Computer Science undergraduate at BINUS University. I’m
+                interested in how AI can be applied to solve real-world
+                problems.
+              </p>
 
-        <!-- Main Headline -->
-        <div class="space-y-4 max-w-4xl">
-          <h1
-            class="text-4xl sm:text-6xl font-extrabold tracking-tight text-gradient leading-tight"
-          >
-            Building AI-Driven Systems & Fullstack Applications.
-          </h1>
-          <p
-            class="text-slate-400 text-base sm:text-lg max-w-2xl font-normal leading-relaxed"
-          >
-            Computer Science Undergraduate at
-            <span class="text-white font-medium">BINUS University</span> with
-            hands-on expertise in machine learning architectures, computer
-            vision pipelines, and fullstack cloud development.
-          </p>
-        </div>
-
-        <!-- Quick Contact / Info Badges Grid -->
-        <div class="flex flex-wrap items-center gap-3 text-xs font-mono pt-2">
-          <a
-            href="mailto:nicholasleonid@gmail.com"
-            class="glass-card px-3.5 py-2 rounded-xl text-slate-300 hover:text-cyan-300 flex items-center gap-2"
-          >
-            <i class="fa-regular fa-envelope text-cyan-400"></i>
-            nicholasleonid@gmail.com
-          </a>
-          <a
-            href="https://linkedin.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="glass-card px-3.5 py-2 rounded-xl text-slate-300 hover:text-cyan-300 flex items-center gap-2"
-          >
-            <i class="fa-brands fa-linkedin-in text-cyan-400"></i>
-            LinkedIn Profile
-          </a>
-          <div
-            class="glass-card px-3.5 py-2 rounded-xl text-slate-300 flex items-center gap-2"
-          >
-            <i class="fa-solid fa-phone text-cyan-400"></i>
-            +62 81293051709
-          </div>
-          <div
-            class="glass-card px-3.5 py-2 rounded-xl text-slate-300 flex items-center gap-2"
-          >
-            <i class="fa-solid fa-location-dot text-cyan-400"></i>
-            Jakarta, Indonesia
-          </div>
-          <div
-            class="glass-card px-3.5 py-2 rounded-xl text-cyan-300 border-cyan-500/20 font-bold flex items-center gap-2"
-          >
-            <i class="fa-solid fa-graduation-cap text-cyan-400"></i>
-            GPA: 3.55 / 4.00
-          </div>
-        </div>
-
-        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 pt-6">
-          <div
-            class="glass-card p-5 rounded-2xl relative overflow-hidden group"
-          >
-            <div
-              class="text-3xl font-extrabold font-mono text-cyan-400 tracking-tight"
-            >
-              4+
-            </div>
-            <div
-              class="text-xs text-slate-400 mt-1 uppercase tracking-wider font-mono"
-            >
-              Major AI/ML Systems
-            </div>
-            <div class="text-[11px] text-slate-500 mt-2">
-              Fullstack Apps, Vision & NLP
-            </div>
-          </div>
-
-          <div
-            class="glass-card p-5 rounded-2xl relative overflow-hidden group"
-          >
-            <div
-              class="text-3xl font-extrabold font-mono text-cyan-400 tracking-tight"
-            >
-              12+ Mo
-            </div>
-            <div
-              class="text-xs text-slate-400 mt-1 uppercase tracking-wider font-mono"
-            >
-              Leadership & PR
-            </div>
-            <div class="text-[11px] text-slate-500 mt-2">
-              Freshmen Leader & Brand Deals
+              <div class="hero-actions reveal">
+                <a class="link-u body-5" href="assets/Nicholas Leonid CV.pdf"
+                  >View CV<span class="pdf-tag caption-5">PDF</span></a
+                >
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="projects" class="space-y-8">
-        <div
-          class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800 pb-4"
-        >
-          <div>
-            <span
-              class="text-xs font-mono text-cyan-400 uppercase tracking-widest"
-              >/02. Selected Work</span
+      <!-- Projects -->
+      <section class="section section-band" id="projects">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-title">
+              <p class="eyebrow caption-3">02 / Selected projects</p>
+              <h2 class="heading-3">Ideas turned into working software.</h2>
+            </div>
+            <a
+              class="link-u body-5"
+              href="https://github.com/nicholasleonid2006"
+              >More on GitHub</a
             >
-            <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">
-              Featured Projects & AI Systems
-            </h2>
-          </div>
-        </div>
-
-        <!-- Projects Grid -->
-        <div class="grid md:grid-cols-2 gap-6" id="projectsGrid">
-          <!-- Project 0: GPA Predictor -->
-          <div
-            class="project-card glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6"
-            data-category="aiml"
-          >
-            <div class="space-y-3">
-              <div class="flex items-center justify-between text-xs font-mono">
-                <span
-                  class="px-2.5 py-1 rounded-md bg-amber-500/10 text-amber-300 border border-amber-500/20"
-                  >Machine Learning</span
-                >
-                <span class="text-slate-500">Python • XGBoost</span>
-              </div>
-              <h3 class="text-xl font-bold text-white">
-                Academic GPA Predictor based on Sleep Behavior
-              </h3>
-              <p class="text-slate-400 text-sm leading-relaxed">
-                Built a Gradient Boosting regressor predicting student GPA from sleep duration and schedule metrics, achieving 0.296 MAE on 634 data points.
-              </p>
-            </div>
-
-            <div class="space-y-4">
-              <div
-                class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300"
-              >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >Python</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >Scikit-Learn</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >Gradient Boosting</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >Streamlit</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-amber-950/60 text-amber-300 border border-amber-500/30"
-                  >0.296 MAE</span
-                >
-              </div>
-
-              <a
-                href="https://github.com/nicholasleonid2006/academic-gpa-predictor"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full py-2.5 rounded-xl bg-slate-800/80 hover:bg-cyan-500/20 hover:text-cyan-300 border border-white/10 text-xs font-mono text-slate-200 transition-all flex items-center justify-center gap-2"
-              >
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                View
-              </a>
-            </div>
           </div>
 
-          <!-- Project 1: HealthFlow -->
-          <div
-            class="project-card glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6"
-            data-category="fullstack aiml"
-          >
-            <div class="space-y-3">
-              <div class="flex items-center justify-between text-xs font-mono">
-                <span
-                  class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-300 border border-cyan-500/20"
-                  >Fullstack AI App</span
-                >
-                <span class="text-slate-500">React • Groq LLaMA 3</span>
+          <div class="projects">
+            <article class="card project tone-lavender project-featured reveal">
+              <div class="project-body">
+                <div class="project-top">
+                  <p class="project-kind caption-3">Application development</p>
+                  <p class="project-num title-1" aria-hidden="true">01</p>
+                </div>
+                <h3 class="heading-5">HealthFlow</h3>
+                <p class="project-text body-3">
+                  A fitness and nutrition app made to track meals, workouts, and
+                  sleep in one place. It helps people spot daily habit patterns
+                  more easily, with photo calorie estimates and guided coaching
+                  suggestions built in.
+                </p>
               </div>
-              <h3
-                class="text-xl font-bold text-white group-hover:text-cyan-300 transition-colors"
-              >
-                HealthFlow | Fitness & Nutrition AI Tracker
-              </h3>
-              <p class="text-slate-400 text-sm leading-relaxed">
-                Full-stack fitness app featuring workout and calorie logging, LLaMA 3 AI coaching, and image-based calorie detection.
-              </p>
-            </div>
-
-            <!-- Tech Stack Tags -->
-            <div class="space-y-4">
-              <div
-                class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300"
-              >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >React</span
+              <div class="project-foot">
+                <ul class="chips">
+                  <li class="chip caption-4">React</li>
+                  <li class="chip caption-4">Node.js</li>
+                  <li class="chip caption-4">Vite</li>
+                  <li class="chip caption-4">Tailwind CSS</li>
+                  <li class="chip caption-4">Supabase</li>
+                  <li class="chip caption-4">Groq LLaMA 3</li>
+                </ul>
+                <a
+                  class="project-link button-sm"
+                  href="https://github.com/nicholasleonid2006/healthflow-app"
                 >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >Node.js</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >Vite</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >Tailwind CSS</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >Supabase</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-cyan-950/60 text-cyan-300 border border-cyan-500/30"
-                  >Groq LLaMA 3</span
-                >
+                  <span>View on GitHub</span>
+                </a>
               </div>
-
-              <a
-                href="https://github.com/nicholasleonid2006/healthflow-app"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full py-2.5 rounded-xl bg-slate-800/80 hover:bg-cyan-500/20 hover:text-cyan-300 border border-white/10 text-xs font-mono text-slate-200 transition-all flex items-center justify-center gap-2"
-              >
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                View
-              </a>
-            </div>
-          </div>
-
-          <!-- Project 2: HEER -->
-          <div
-            class="project-card glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6"
-            data-category="aiml"
-          >
-            <div class="space-y-3">
-              <div class="flex items-center justify-between text-xs font-mono">
-                <span
-                  class="px-2.5 py-1 rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20"
-                  >Research Paper</span
-                >
-                <span class="text-slate-500">FER2013 • EfficientNetB0</span>
+            </article>
+            <article class="card project tone-sand reveal">
+              <div class="project-body">
+                <div class="project-top">
+                  <p class="project-kind caption-3">Research paper</p>
+                  <p class="project-num title-1" aria-hidden="true">02</p>
+                </div>
+                <h3 class="heading-5">Facial emotion recognition (HEER)</h3>
+                <p class="project-text body-3">
+                  A facial expression reader built to recognize human emotions
+                  from images. It tests whether focusing on key facial points
+                  improves accuracy without needing a heavy model
+                </p>
               </div>
-              <h3 class="text-xl font-bold text-white">
-                Facial Emotion Recognition Framework (HEER)
-              </h3>
-              <p class="text-slate-400 text-sm leading-relaxed">
-                Lightweight EfficientNetB0 framework with SE Attention achieving 71.45% accuracy on FER2013 with lower parameters than ResNet50.
-              </p>
-            </div>
-
-            <div class="space-y-4">
-              <div
-                class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300"
-              >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >PyTorch</span
+              <div class="project-foot">
+                <ul class="chips">
+                  <li class="chip caption-4">PyTorch</li>
+                  <li class="chip caption-4">EfficientNetB0</li>
+                  <li class="chip caption-4">SE attention</li>
+                  <li class="chip caption-4">Landmark guidance</li>
+                </ul>
+                <a
+                  class="project-link button-sm"
+                  href="https://github.com/nicholasleonid2006/facial-emotion-recognition/blob/main/Research%20Paper%20HEER.pdf"
                 >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >EfficientNetB0</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >SE Attention</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >Landmark Guidance</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-purple-950/60 text-purple-300 border border-purple-500/30"
-                  >71.45% FER2013 Accuracy</span
-                >
+                  <span>Read the paper</span>
+                </a>
               </div>
-
-              <a
-                href="https://github.com/nicholasleonid2006/facial-emotion-recognition/blob/main/Research%20Paper%20HEER.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full py-2.5 rounded-xl bg-slate-800/80 hover:bg-cyan-500/20 hover:text-cyan-300 border border-white/10 text-xs font-mono text-slate-200 transition-all flex items-center justify-center gap-2"
-              >
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                View
-              </a>
-            </div>
-          </div>
-
-          <!-- Project 3: Indonesian Text Summarizer -->
-          <div
-            class="project-card glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6"
-            data-category="nlp aiml"
-          >
-            <div class="space-y-3">
-              <div class="flex items-center justify-between text-xs font-mono">
-                <span
-                  class="px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20"
-                  >Natural Language Processing</span
-                >
-                <span class="text-slate-500">XL-Sum • Hugging Face</span>
+            </article>
+            <article class="card project tone-pink reveal">
+              <div class="project-body">
+                <div class="project-top">
+                  <p class="project-kind caption-3">Computer vision</p>
+                  <p class="project-num title-1" aria-hidden="true">03</p>
+                </div>
+                <h3 class="heading-5">ASL sign language detection</h3>
+                <p class="project-text body-3">
+                  A sign language reader that turns hand shapes into recognized
+                  signs. It is meant to make sign detection practical on
+                  everyday computers, turning live hand movements into clear
+                  labels smoothly.
+                </p>
               </div>
-              <h3 class="text-xl font-bold text-white">
-                Indonesian Text Summarizer
-              </h3>
-              <p class="text-slate-400 text-sm leading-relaxed">
-                Fine-tuned transformers (BART, PEGASUS, mT5) on XL-Sum dataset, reaching 22.75 ROUGE-1 score with live Hugging Face deployment.
-              </p>
-            </div>
-
-            <div class="space-y-4">
-              <div
-                class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300"
-              >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >PyTorch</span
+              <div class="project-foot">
+                <ul class="chips">
+                  <li class="chip caption-4">MediaPipe</li>
+                  <li class="chip caption-4">OpenCV</li>
+                  <li class="chip caption-4">Scikit Learn</li>
+                  <li class="chip caption-4">Python</li>
+                </ul>
+                <a
+                  class="project-link button-sm"
+                  href="https://github.com/nicholasleonid2006/asl-detection"
                 >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >Hugging Face</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >BART</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >PEGASUS</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >mT5 / T5</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-emerald-950/60 text-emerald-300 border border-emerald-500/30"
-                  >22.75 ROUGE-1</span
-                >
+                  <span>View on GitHub</span>
+                </a>
               </div>
-
-              <a
-                href="https://github.com/nicholasleonid2006/indonesian-text-summarizer"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full py-2.5 rounded-xl bg-slate-800/80 hover:bg-cyan-500/20 hover:text-cyan-300 border border-white/10 text-xs font-mono text-slate-200 transition-all flex items-center justify-center gap-2"
-              >
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                View
-              </a>
-            </div>
-          </div>
-
-          <!-- Project 4: ASL Detection using Mediapipe -->
-          <div
-            class="project-card glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6"
-            data-category="aiml"
-          >
-            <div class="space-y-3">
-              <div class="flex items-center justify-between text-xs font-mono">
-                <span
-                  class="px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-300 border border-blue-500/20"
-                  >Computer Vision</span
-                >
-                <span class="text-slate-500">45 FPS • CPU Optimized</span>
+            </article>
+            <article class="card project tone-sage reveal">
+              <div class="project-body">
+                <div class="project-top">
+                  <p class="project-kind caption-3">
+                    Natural language processing
+                  </p>
+                  <p class="project-num title-1" aria-hidden="true">04</p>
+                </div>
+                <h3 class="heading-5">Indonesian text summarizer</h3>
+                <p class="project-text body-3">
+                  A summary tool that shortens long Indonesian articles into key
+                  points. It helps readers grasp news faster without reading
+                  full stories, producing short summaries in a working web demo.
+                </p>
               </div>
-              <h3 class="text-xl font-bold text-white">
-                ASL Sign Language Detection Pipeline
-              </h3>
-              <p class="text-slate-400 text-sm leading-relaxed">
-                Real-time ASL recognition system using 3D MediaPipe landmarks and RBF-SVC, reaching 99.74% accuracy at 45 FPS on CPU.
-              </p>
-            </div>
-
-            <div class="space-y-4">
-              <div
-                class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300"
-              >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >MediaPipe 3D</span
+              <div class="project-foot">
+                <ul class="chips">
+                  <li class="chip caption-4">PyTorch</li>
+                  <li class="chip caption-4">Hugging Face</li>
+                  <li class="chip caption-4">BART</li>
+                  <li class="chip caption-4">PEGASUS</li>
+                  <li class="chip caption-4">mT5</li>
+                </ul>
+                <a
+                  class="project-link button-sm"
+                  href="https://github.com/nicholasleonid2006/indonesian-text-summarizer"
                 >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >OpenCV</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >Scikit-Learn SVC</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/80 border border-white/5"
-                  >Python</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-blue-950/60 text-blue-300 border border-blue-500/30"
-                  >99.74% Accuracy</span
-                >
+                  <span>View on GitHub</span>
+                </a>
               </div>
-
-              <a
-                href="https://github.com/nicholasleonid2006/asl-detection"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full py-2.5 rounded-xl bg-slate-800/80 hover:bg-cyan-500/20 hover:text-cyan-300 border border-white/10 text-xs font-mono text-slate-200 transition-all flex items-center justify-center gap-2"
-              >
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                View
-              </a>
-            </div>
+            </article>
+            <article class="card project tone-sky reveal">
+              <div class="project-body">
+                <div class="project-top">
+                  <p class="project-kind caption-3">Machine learning</p>
+                  <p class="project-num title-1" aria-hidden="true">05</p>
+                </div>
+                <h3 class="heading-5">Academic GPA predictor</h3>
+                <p class="project-text body-3">
+                  A study habit tool that estimates a student’s GPA from sleep
+                  and weekly schedules. It shows how daily routines can affect
+                  grades, giving clear grade estimates in an interactive app.
+                </p>
+              </div>
+              <div class="project-foot">
+                <ul class="chips">
+                  <li class="chip caption-4">Python</li>
+                  <li class="chip caption-4">Scikit Learn</li>
+                  <li class="chip caption-4">Gradient Boosting</li>
+                  <li class="chip caption-4">Streamlit</li>
+                </ul>
+                <a
+                  class="project-link button-sm"
+                  href="https://github.com/nicholasleonid2006/academic-gpa-predictor"
+                >
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <section id="experience" class="space-y-8">
-        <div>
-          <span
-            class="text-xs font-mono text-cyan-400 uppercase tracking-widest"
-            >/03. Career & Leadership</span
-          >
-          <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">
-            Work Experience & Leadership
-          </h2>
+      <!-- How I work -->
+      <section class="section" id="process">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-title">
+              <p class="eyebrow caption-3">03 / Process</p>
+              <h2 class="heading-3">Measure it, compare it, ship it.</h2>
+            </div>
+          </div>
+
+          <ol class="steps">
+            <li class="card step reveal">
+              <p class="step-num title-1">01</p>
+              <h3 class="heading-6">Start with one working piece</h3>
+              <p class="step-text body-3">
+                I build the simplest working version first so I can see it run
+                right away, then add more parts one by one.
+              </p>
+            </li>
+            <li class="card step reveal">
+              <p class="step-num title-1">02</p>
+              <h3 class="heading-6">Test what can go wrong</h3>
+              <p class="step-text body-3">
+                I try unusual inputs, compare different ways to solve the
+                problem, and fix bugs before moving forward.
+              </p>
+            </li>
+            <li class="card step reveal">
+              <p class="step-num title-1">03</p>
+              <h3 class="heading-6">Finish and share it</h3>
+              <p class="step-text body-3">
+                Once everything connects and runs smoothly, I put it in a place
+                people can try and save the code on GitHub.
+              </p>
+            </li>
+          </ol>
         </div>
+      </section>
 
-        <div class="relative border-l border-slate-800 ml-3 pl-6 space-y-10">
-          <!-- Item 1 -->
-          <div class="relative group">
-            <!-- Timeline dot -->
-            <div
-              class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-cyan-400 border-4 border-slate-950 group-hover:scale-125 transition-transform"
-            ></div>
+      <!-- Background -->
+      <section class="section section-flush section-band" id="experience">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-title">
+              <p class="eyebrow caption-3">04 / Background</p>
+              <h2 class="heading-3">Study, leadership, and mentoring.</h2>
+            </div>
+          </div>
 
-            <div class="glass-card p-6 rounded-2xl space-y-3">
-              <div
-                class="flex flex-col sm:flex-row sm:items-center justify-between text-xs font-mono gap-1"
-              >
-                <span class="text-cyan-400 font-bold">BINUS UNIVERSITY</span>
-                <span class="text-slate-500">Jul 2026 – Present</span>
+          <ol class="timeline">
+            <li class="tl-item reveal">
+              <span class="tl-dot dot-pink" aria-hidden="true"></span>
+              <div class="tl-when">
+                <p class="body-5">Jul 2026 to present</p>
+                <p class="tl-meta caption-4">Leadership</p>
               </div>
-
-              <h3 class="text-lg font-bold text-white">
-                Freshmen Leader & Freshmen Partner | First Year Program
-              </h3>
-
-              <ul
-                class="space-y-2 text-sm text-slate-300 list-disc list-inside leading-relaxed"
-              >
-                <li>
+              <div class="tl-what">
+                <h3 class="title-1">
+                  Freshmen Leader &amp; Freshmen Partner, First Year Program
+                </h3>
+                <p class="tl-org body-6">BINUS University</p>
+                <p class="tl-text body-3">
                   Guided incoming freshmen through campus orientation,
                   introducing university facilities, academic policies, and
-                  campus life.
-                </li>
-                <li>
-                  Mentored first-year students on course management, study
-                  habits, and adapting to university life.
-                </li>
+                  campus life. Mentored first year students on course
+                  management, study habits, and adapting to university life.
+                </p>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <span class="tl-dot dot-yellow" aria-hidden="true"></span>
+              <div class="tl-when">
+                <p class="body-5">Jan 2024 to Jan 2025</p>
+                <p class="tl-meta caption-4">Leadership, 12 months</p>
+              </div>
+              <div class="tl-what">
+                <h3 class="title-1">
+                  Activist MCB, Public Relation &amp; Marketing
+                </h3>
+                <p class="tl-org body-6">BINUS University</p>
+                <p class="tl-text body-3">
+                  Partnered with brands like Skintific, Garnier, Wardah, and
+                  MakeOver to negotiate sponsorship terms and run marketing
+                  campaigns for campus events.
+                </p>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <span class="tl-dot dot-blue" aria-hidden="true"></span>
+              <div class="tl-when">
+                <p class="body-5">2024 to present</p>
+                <p class="tl-meta caption-4">Education</p>
+              </div>
+              <div class="tl-what">
+                <h3 class="title-1">Computer Science Undergraduate</h3>
+                <p class="tl-org body-6">BINUS University</p>
+                <p class="tl-text body-3">
+                  GPA 3.55 / 4.00. Undergraduate studies with projects across
+                  machine learning, computer vision, natural language
+                  processing, and fullstack development.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="sub-head reveal">
+            <h3 class="heading-5">Beyond the classroom.</h3>
+          </div>
+          <ul class="rows">
+            <li class="row reveal">
+              <div class="row-main">
+                <p class="row-org caption-3">AIESEC in BINUS</p>
+                <h4 class="title-1">AFL Delegate, Participant</h4>
+                <p class="row-text body-6">
+                  Completed leadership and mentorship modules on cross cultural
+                  management and soft skills, and delivered group presentations
+                  and pitches on simulated case studies.
+                </p>
+              </div>
+              <p class="row-date caption-2">Aug 2024 to Nov 2024</p>
+            </li>
+            <li class="row reveal">
+              <div class="row-main">
+                <p class="row-org caption-3">Yayasan Karya Sang Timur</p>
+                <h4 class="title-1">Mathematics Tutor, Volunteer</h4>
+                <p class="row-text body-6">
+                  Taught foundational mathematics concepts and problem solving
+                  techniques to primary and secondary students.
+                </p>
+              </div>
+              <p class="row-date caption-2">Sep 2024</p>
+            </li>
+            <li class="row reveal">
+              <div class="row-main">
+                <p class="row-org caption-3">SMAK 5 PENABUR Jakarta</p>
+                <h4 class="title-1">
+                  Committee Member, Escalades 2023, Security Section
+                </h4>
+                <p class="row-text body-6">
+                  Coordinated event promotion and secured corporate sponsorships
+                  for a large school festival, and worked in a team on
+                  operations and attendee safety.
+                </p>
+              </div>
+              <p class="row-date caption-2">May 2023 to Aug 2023</p>
+            </li>
+            <li class="row reveal">
+              <div class="row-main">
+                <p class="row-org caption-3">Wihara Ekayana Arama</p>
+                <h4 class="title-1">
+                  Security Volunteer, Tri Suci Waisak 2570 T.B. / 2026
+                </h4>
+                <p class="row-text body-6">
+                  Managed crowd flow, venue security, and access control during
+                  the Vesak Day celebration.
+                </p>
+              </div>
+              <p class="row-date caption-2">May 2026</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section section-flush" id="skills">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-title">
+              <p class="eyebrow caption-3">05 / Toolkit</p>
+              <h2 class="heading-3">Tools I build with.</h2>
+            </div>
+          </div>
+
+          <div class="skills">
+            <article class="card skill reveal">
+              <div class="skill-head">
+                <i class="ph ph-code" aria-hidden="true"></i>
+                <h3 class="title-2">Programming languages</h3>
+              </div>
+              <ul class="chips">
+                <li class="chip caption-4">Python</li>
+                <li class="chip caption-4">C</li>
+                <li class="chip caption-4">JavaScript</li>
+                <li class="chip caption-4">TypeScript</li>
+                <li class="chip caption-4">SQL</li>
+                <li class="chip caption-4">HTML / CSS</li>
               </ul>
-
-              <div
-                class="pt-2 flex flex-wrap gap-2 text-[11px] font-mono text-slate-400"
-              >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/60 border border-white/5"
-                  >Mentorship</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/60 border border-white/5"
-                  >Peer Guidance</span
-                >
-                <span
-                  class="px-2 py-0.5 rounded bg-slate-800/60 border border-white/5"
-                  >Leadership</span
-                >
+            </article>
+            <article class="card skill reveal">
+              <div class="skill-head">
+                <i class="ph ph-brain" aria-hidden="true"></i>
+                <h3 class="title-2">AI and machine learning</h3>
               </div>
-            </div>
-          </div>
-
-          <!-- Item 2 -->
-          <div class="relative group">
-            <!-- Timeline dot -->
-            <div
-              class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-slate-700 border-4 border-slate-950 group-hover:bg-cyan-400 transition-colors"
-            ></div>
-
-            <div class="glass-card p-6 rounded-2xl space-y-3">
-              <div
-                class="flex flex-col sm:flex-row sm:items-center justify-between text-xs font-mono gap-1"
-              >
-                <span class="text-cyan-400 font-bold">BINUS UNIVERSITY</span>
-                <span class="text-slate-500"
-                  >Jan 2024 – Jan 2025 (12 Months)</span
-                >
+              <ul class="chips">
+                <li class="chip caption-4">PyTorch</li>
+                <li class="chip caption-4">TensorFlow</li>
+                <li class="chip caption-4">OpenCV</li>
+                <li class="chip caption-4">MediaPipe</li>
+                <li class="chip caption-4">Scikit Learn</li>
+                <li class="chip caption-4">Deep learning (CNN)</li>
+                <li class="chip caption-4">Computer vision</li>
+                <li class="chip caption-4">NLP</li>
+              </ul>
+            </article>
+            <article class="card skill reveal">
+              <div class="skill-head">
+                <i class="ph ph-stack" aria-hidden="true"></i>
+                <h3 class="title-2">Frameworks and frontend</h3>
               </div>
-
-              <h3 class="text-lg font-bold text-white">
-                Activist MCB | Public Relation & Marketing
-              </h3>
-
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Partnered with top national and international cosmetic brands to
-                negotiate event sponsorship terms and targeted campus marketing
-                campaigns.
-              </p>
-
-              <div
-                class="pt-1 flex flex-wrap items-center gap-2 text-xs font-mono text-slate-300"
-              >
-                <span class="text-slate-500 text-[11px]"
-                  >Key Brand Partners Negotiated:</span
-                >
-                <span
-                  class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyan-300"
-                  >Skintific</span
-                >
-                <span
-                  class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyan-300"
-                  >Garnier</span
-                >
-                <span
-                  class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyan-300"
-                  >Wardah</span
-                >
-                <span
-                  class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyan-300"
-                  >MakeOver</span
-                >
+              <ul class="chips">
+                <li class="chip caption-4">React</li>
+                <li class="chip caption-4">Node.js</li>
+                <li class="chip caption-4">Vite</li>
+                <li class="chip caption-4">Tailwind CSS</li>
+              </ul>
+            </article>
+            <article class="card skill reveal">
+              <div class="skill-head">
+                <i class="ph ph-database" aria-hidden="true"></i>
+                <h3 class="title-2">Databases and tools</h3>
               </div>
-            </div>
-          </div>
-
-          <!-- Item 3 -->
-          <div class="relative group">
-            <div
-              class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-slate-700 border-4 border-slate-950 group-hover:bg-cyan-400 transition-colors"
-            ></div>
-
-            <div class="glass-card p-6 rounded-2xl space-y-3">
-              <div
-                class="flex flex-col sm:flex-row sm:items-center justify-between text-xs font-mono gap-1"
-              >
-                <span class="text-cyan-400 font-bold"
-                  >SMAK 5 PENABUR JAKARTA</span
-                >
-                <span class="text-slate-500"
-                  >May 2023 – Aug 2023 (3 Months)</span
-                >
-              </div>
-
-              <h3 class="text-lg font-bold text-white">
-                Committee Member of Escalades 2023 | Security Section
-              </h3>
-
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Coordinated event promotion and secured corporate sponsorships
-                for a large-scale school festival. Worked in a team to ensure
-                smooth operations and safety for attendees.
-              </p>
-            </div>
-          </div>
-
-          <!-- Item 4 -->
-          <div class="relative group">
-            <div
-              class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-slate-700 border-4 border-slate-950 group-hover:bg-cyan-400 transition-colors"
-            ></div>
-
-            <div class="glass-card p-6 rounded-2xl space-y-3">
-              <div
-                class="flex flex-col sm:flex-row sm:items-center justify-between text-xs font-mono gap-1"
-              >
-                <span class="text-cyan-400 font-bold">AIESEC IN BINUS</span>
-                <span class="text-slate-500"
-                  >Aug 2024 – Nov 2024 (3 Months)</span
-                >
-              </div>
-
-              <h3 class="text-lg font-bold text-white">
-                AFL Delegate | Participant
-              </h3>
-
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Completed leadership and mentorship modules focused on
-                cross-cultural management and soft skills. Delivered group
-                presentations and pitching challenges to resolve simulated
-                organizational case studies.
-              </p>
-            </div>
-          </div>
-
-          <!-- Item 5 -->
-          <div class="relative group">
-            <div
-              class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-slate-700 border-4 border-slate-950 group-hover:bg-cyan-400 transition-colors"
-            ></div>
-
-            <div class="glass-card p-6 rounded-2xl space-y-3">
-              <div
-                class="flex flex-col sm:flex-row sm:items-center justify-between text-xs font-mono gap-1"
-              >
-                <span class="text-cyan-400 font-bold"
-                  >YAYASAN KARYA SANG TIMUR</span
-                >
-                <span class="text-slate-500">Sep 2024</span>
-              </div>
-
-              <h3 class="text-lg font-bold text-white">
-                Mathematics Tutor | Volunteer
-              </h3>
-
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Taught foundational mathematics concepts and problem-solving
-                techniques to primary and secondary students.
-              </p>
-            </div>
-          </div>
-
-          <!-- Item 6 -->
-          <div class="relative group">
-            <div
-              class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-slate-700 border-4 border-slate-950 group-hover:bg-cyan-400 transition-colors"
-            ></div>
-
-            <div class="glass-card p-6 rounded-2xl space-y-3">
-              <div
-                class="flex flex-col sm:flex-row sm:items-center justify-between text-xs font-mono gap-1"
-              >
-                <span class="text-cyan-400 font-bold"
-                  >WIHARA EKAYANA ARAMA</span
-                >
-                <span class="text-slate-500">May 2026</span>
-              </div>
-
-              <h3 class="text-lg font-bold text-white">
-                Tri Suci Waisak 2570 T.B. / 2026 | Security Volunteer
-              </h3>
-
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Managed crowd flow, venue security, and access control for
-                attendees during the Vesak Day celebration.
-              </p>
-            </div>
+              <ul class="chips">
+                <li class="chip caption-4">MySQL</li>
+                <li class="chip caption-4">Supabase</li>
+                <li class="chip caption-4">Streamlit</li>
+                <li class="chip caption-4">Git &amp; GitHub</li>
+                <li class="chip caption-4">Hugging Face Spaces</li>
+              </ul>
+            </article>
           </div>
         </div>
       </section>
 
-      <section id="skills" class="space-y-8">
-        <div>
-          <span
-            class="text-xs font-mono text-cyan-400 uppercase tracking-widest"
-            >/04. Technical Capabilities</span
-          >
-          <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">
-            Skills & Tools Matrix
-          </h2>
+      <!-- FAQ -->
+      <section class="section section-flush section-band" id="faq">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-title">
+              <p class="eyebrow caption-3">06 / FAQ</p>
+              <h2 class="heading-3">Questions recruiters ask.</h2>
+            </div>
+          </div>
+
+          <div class="faq reveal">
+            <details class="faq-item" name="faq">
+              <summary class="title-3">
+                Which internships are you looking for?
+                <i class="ph ph-caret-down" aria-hidden="true"></i>
+              </summary>
+              <p class="faq-answer body-3">
+                I am looking for AI/ML internships and Application Development
+                internships, both at Indonesian companies.
+              </p>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="title-3">
+                Where are you based?
+                <i class="ph ph-caret-down" aria-hidden="true"></i>
+              </summary>
+              <p class="faq-answer body-3">
+                I live in Jakarta, Indonesia, and I study Computer Science at
+                BINUS University.
+              </p>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="title-3">
+                When are you available?
+                <i class="ph ph-caret-down" aria-hidden="true"></i>
+              </summary>
+              <p class="faq-answer body-3">
+                Email me the internship dates and working format, and I will
+                reply with my availability.
+              </p>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="title-3">
+                What do you work with?
+                <i class="ph ph-caret-down" aria-hidden="true"></i>
+              </summary>
+              <p class="faq-answer body-3">
+                On the machine learning side I use PyTorch, TensorFlow, scikit
+                learn, OpenCV, MediaPipe, and Hugging Face. On the application
+                side I use React, Node.js, Tailwind CSS, and Supabase.
+              </p>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="title-3">
+                Where can I see your certifications?
+                <i class="ph ph-caret-down" aria-hidden="true"></i>
+              </summary>
+              <p class="faq-answer body-3">
+                My certifications are on my LinkedIn profile. Screenshots, and
+                source code are in each project’s GitHub repository.
+              </p>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="title-3">
+                Have you worked in a team?
+                <i class="ph ph-caret-down" aria-hidden="true"></i>
+              </summary>
+              <p class="faq-answer body-3">
+                Yes. I mentor first year students at BINUS as a Freshmen Leader,
+                and was an Activist Modelling Club Binus. I negotiated
+                sponsorship terms with brands such as Skintific, Garnier,
+                Wardah, and MakeOver.
+              </p>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="title-3">
+                What is the best way to reach you?
+                <i class="ph ph-caret-down" aria-hidden="true"></i>
+              </summary>
+              <p class="faq-answer body-3">
+                Email works best at nicholasleonid@gmail.com. You can also
+                message me on LinkedIn.
+              </p>
+            </details>
+          </div>
         </div>
+      </section>
 
-        <div class="grid md:grid-cols-2 gap-6">
-          <!-- Programming Languages -->
-          <div class="glass-card p-6 rounded-2xl space-y-4">
-            <div
-              class="flex items-center gap-3 text-cyan-400 font-mono text-sm font-bold border-b border-white/5 pb-3"
-            >
-              <i class="fa-solid fa-code"></i>
-              <span>PROGRAMMING LANGUAGES</span>
+      <!-- Final call to action -->
+      <section class="contact section" id="contact">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-main">
+              <p class="eyebrow caption-3 reveal">07 / Contact</p>
+              <h2 class="heading-3 reveal">Let’s talk and connect.</h2>
+              <p class="contact-sub title-2 reveal">
+                Send me the role, the team, and your timeline, and I will get
+                back to you.
+              </p>
+              <button
+                class="contact-email title-1 reveal"
+                type="button"
+                data-copy="nicholasleonid@gmail.com"
+                aria-label="Copy email address nicholasleonid@gmail.com"
+              >
+                <span>nicholasleonid@gmail.com</span>
+                <i class="ph ph-copy" aria-hidden="true"></i>
+              </button>
             </div>
-            <div class="flex flex-wrap gap-2">
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >Python</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >C</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >JavaScript</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >TypeScript</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >SQL</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >HTML / CSS</span
-              >
-            </div>
-          </div>
 
-          <!-- AI & Machine Learning -->
-          <div class="glass-card p-6 rounded-2xl space-y-4">
-            <div
-              class="flex items-center gap-3 text-cyan-400 font-mono text-sm font-bold border-b border-white/5 pb-3"
-            >
-              <i class="fa-solid fa-brain"></i>
-              <span>AI / MACHINE LEARNING</span>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-cyan-300 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >PyTorch</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-cyan-300 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >TensorFlow</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >OpenCV</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >MediaPipe</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >Scikit-Learn</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >Deep Learning (CNN)</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >Computer Vision</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >NLP</span
-              >
-            </div>
-          </div>
-
-          <!-- Web Frameworks -->
-          <div class="glass-card p-6 rounded-2xl space-y-4">
-            <div
-              class="flex items-center gap-3 text-cyan-400 font-mono text-sm font-bold border-b border-white/5 pb-3"
-            >
-              <i class="fa-solid fa-layer-group"></i>
-              <span>FRAMEWORKS & FRONTEND</span>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >React</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >Node.js</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >Vite</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >Tailwind CSS</span
-              >
-            </div>
-          </div>
-
-          <!-- Databases & Tools -->
-          <div class="glass-card p-6 rounded-2xl space-y-4">
-            <div
-              class="flex items-center gap-3 text-cyan-400 font-mono text-sm font-bold border-b border-white/5 pb-3"
-            >
-              <i class="fa-solid fa-database"></i>
-              <span>DATABASES & INFRASTRUCTURE</span>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >MySQL</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >Supabase</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >Streamlit</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >Git & GitHub</span
-              >
-              <span
-                class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700/60 text-slate-200 text-xs font-mono hover:border-cyan-500/50 transition-colors"
-                >Hugging Face Spaces</span
-              >
-            </div>
+            <ul class="contact-links reveal">
+              <li>
+                <a class="title-3" href="assets/Nicholas Leonid CV.pdf">
+                  <span>View CV (PDF)</span>
+                </a>
+              </li>
+              <li>
+                <a class="title-3" href="https://github.com/nicholasleonid2006">
+                  <span>GitHub</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="title-3"
+                  href="https://www.linkedin.com/in/nicholas-leonid-361789326"
+                >
+                  <span>LinkedIn</span>
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- Footer -->
-    <footer
-      class="border-t border-white/5 py-8 text-center text-xs font-mono text-slate-500"
-    >
-      <p>© 2026 Nicholas Leonid.</p>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p class="caption-2 muted">© 2026 Nicholas Leonid</p>
+        <nav class="footer-links caption-2" aria-label="Footer">
+          <a href="#top">Back to top</a>
+        </nav>
+      </div>
     </footer>
 
-    <div
-      id="projectModal"
-      class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4"
-    >
-      <div
-        class="glass-card max-w-xl w-full rounded-2xl p-6 space-y-5 relative max-h-[90vh] overflow-y-auto"
-      >
-        <button
-          onclick="closeDemoModal()"
-          class="absolute top-4 right-4 text-slate-400 hover:text-white"
-        >
-          <i class="fa-solid fa-xmark text-lg"></i>
-        </button>
+    <div class="toast body-5" id="toast" role="status" aria-live="polite"></div>
 
-        <div id="modalContent" class="space-y-4">
-          <!-- Content inserted dynamically via JS -->
-        </div>
-      </div>
-    </div>
-
-    <!-- Notification Toast Box -->
-    <div
-      id="toast"
-      class="fixed bottom-6 right-6 z-50 px-4 py-3 rounded-xl bg-cyan-500 text-slate-950 font-mono text-xs font-bold shadow-xl transform translate-y-20 opacity-0 transition-all duration-300 flex items-center gap-2"
-    >
-      <i class="fa-solid fa-circle-check"></i>
-      <span id="toastMsg">Action completed!</span>
-    </div>
-
-    <script>
-      // Copy Contact Information
-      function copyContactInfo() {
-        const email = "nicholasleonid@gmail.com";
-        const dummy = document.createElement("textarea");
-        document.body.appendChild(dummy);
-        dummy.value = email;
-        dummy.select();
-        document.execCommand("copy");
-        document.body.removeChild(dummy);
-
-        showToast("Copied email (nicholasleonid@gmail.com) to clipboard!");
-      }
-
-      // Toast notification
-      function showToast(msg) {
-        const toast = document.getElementById("toast");
-        const toastMsg = document.getElementById("toastMsg");
-        toastMsg.textContent = msg;
-        toast.classList.remove("translate-y-20", "opacity-0");
-
-        setTimeout(() => {
-          toast.classList.add("translate-y-20", "opacity-0");
-        }, 3000);
-      }
-
-      // Filter Projects
-      function filterProjects(category) {
-        const cards = document.querySelectorAll(".project-card");
-        const buttons = document.querySelectorAll(".filter-btn");
-
-        buttons.forEach((btn) => {
-          btn.classList.remove(
-            "bg-cyan-500/20",
-            "text-cyan-300",
-            "border-cyan-500/40",
-          );
-          btn.classList.add("bg-slate-900", "text-slate-400", "border-white/5");
-        });
-
-        event.target.classList.remove(
-          "bg-slate-900",
-          "text-slate-400",
-          "border-white/5",
-        );
-        event.target.classList.add(
-          "bg-cyan-500/20",
-          "text-cyan-300",
-          "border-cyan-500/40",
-        );
-
-        cards.forEach((card) => {
-          const cats = card.getAttribute("data-category").split(" ");
-          if (category === "all" || cats.includes(category)) {
-            card.style.display = "flex";
-          } else {
-            card.style.display = "none";
-          }
-        });
-      }
-
-      // Modal data source
-      const modalData = {
-        SleepGPA: {
-          title: "Academic GPA Predictor based on Sleep Behavior",
-          badge: "Python • Scikit-Learn • Gradient Boosting",
-          details: [
-            "Developed and deployed a Gradient Boosting regression pipeline for GPA prediction using sleep duration, schedule consistency, and previous GPA.",
-            "Used a dataset from 634 students to model semester GPA outcomes with focused behavioral features.",
-            "Achieved a 0.296 MAE while presenting the results through a lightweight interactive Streamlit interface.",
-          ],
-        },
-        HealthFlow: {
-          title: "HealthFlow — Fullstack Fitness Tracking AI Web App",
-          badge: "React • Supabase • Groq LLaMA 3",
-          details: [
-            "Automated calorie, exercise, and sleep cycle logging with responsive visual dashboards.",
-            "Powered by Groq LLaMA 3 inference engine for instant personalized fitness coaching.",
-            "Computer vision pipeline for image-based meal recognition and calorie auto-estimation.",
-            "Built using modern reactive tech stack: React, Vite, Tailwind CSS, Supabase backend.",
-          ],
-        },
-        HEER: {
-          title: "Facial Emotion Recognition (HEER)",
-          badge: "PyTorch • EfficientNetB0 • Landmark SE Attention",
-          details: [
-            "Developed Lightweight Facial Emotion Recognition framework achieving 71.45% accuracy on benchmark FER2013 dataset.",
-            "Incorporated Squeeze-and-Excitation (SE) Attention mechanism and facial landmark guidance.",
-            "Significantly reduced total trainable parameter count compared to classical architectures like ResNet50 and VGGNet.",
-          ],
-        },
-        TextSummarizer: {
-          title: "Indonesian Abstractive Text Summarizer",
-          badge: "Hugging Face • PyTorch • XL-Sum Dataset",
-          details: [
-            "Fine-tuned BART, PEGASUS, mT5, and T5 transformer models on XL-Sum Indonesian corpus.",
-            "BART achieved top performance with a ROUGE-1 score of 22.75.",
-            "Deployed directly to Hugging Face Spaces for continuous inference and testing.",
-          ],
-        },
-        ASL: {
-          title: "ASL Detection via MediaPipe 3D Landmarks",
-          badge: "45 FPS CPU Pipeline • 99.74% Accuracy",
-          details: [
-            "Captured 3D spatial hand landmarks utilizing Google MediaPipe Hands framework.",
-            "Engineered lightweight feature vectors passed into Support Vector Classifier (RBF Kernel).",
-            "Maintained 99.74% test accuracy with sub-millisecond inference time on standard CPUs at 45 FPS.",
-          ],
-        },
-      };
-
-      // Open Modal
-      function openDemoModal(key) {
-        const data = modalData[key];
-        if (!data) return;
-
-        const container = document.getElementById("modalContent");
-        container.innerHTML = `
-        <div class="text-xs font-mono text-cyan-400 uppercase">${data.badge}</div>
-        <h3 class="text-xl font-bold text-white">${data.title}</h3>
-        <div class="space-y-2 pt-2">
-          ${data.details
-            .map(
-              (item) => `
-            <div class="flex items-start gap-2.5 text-xs text-slate-300">
-              <i class="fa-solid fa-check text-cyan-400 mt-0.5"></i>
-              <span>${item}</span>
-            </div>
-          `,
-            )
-            .join("")}
-        </div>
-        <div class="pt-4 flex justify-end">
-          <button onclick="closeDemoModal()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-mono text-slate-200">Close</button>
-        </div>
-      `;
-
-        document.getElementById("projectModal").classList.remove("hidden");
-        document.getElementById("projectModal").classList.add("flex");
-      }
-
-      // Close Modal
-      function closeDemoModal() {
-        document.getElementById("projectModal").classList.add("hidden");
-        document.getElementById("projectModal").classList.remove("flex");
-      }
-    </script>
+    <script src="assets/main.js" defer></script>
   </body>
 </html>
