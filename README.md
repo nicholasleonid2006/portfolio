@@ -1,40 +1,115 @@
-# Nicholas Leonid portfolio
 
-A static, dependency free portfolio site. No build step, no framework.
+# Nicholas Leonid | Personal Portfolio
 
-## Files
+A personal portfolio website showcasing my background, technical skills, experience, and projects in artificial intelligence, machine learning, and fullstack development.
 
-- `index.html` is the home page
-- `privacy.html`, `terms.html` and `404.html` are the legal and error pages
-- `assets/styles.css` holds the design tokens and named text styles (heading 1 to 6, title 1 to 5, body 1 to 6, button, caption)
-- `assets/main.js` handles scroll reveals, the tagline word reveal, the mobile menu, and copy email
-- `assets/og.png` is the social sharing image, `assets/favicon.svg` is the favicon
-- `assets/CV_Nicholas_Leonid.pdf` is the CV linked from the hero. Replace the file to update it.
+Built with HTML, CSS, and vanilla JavaScript. No frameworks, dependencies, or build tools required.
 
-## Deploy on GitHub Pages
+## About
 
-1. Replace the contents of your repository with these files and push.
-2. In the repository, open Settings, then Pages, and set the source to the `main` branch, root folder.
-3. After it is live, open `index.html` and change the `og:image` value to the full address, for example `https://your-username.github.io/portfolio/assets/og.png`.
+I'm Nicholas Leonid, a Computer Science student at BINUS University interested in artificial intelligence, machine learning, and software development.
 
-Vercel and Netlify also work. Import the repository and leave the build command empty.
+I enjoy building practical applications, developing machine learning models, and exploring how technology can solve real-world problems.
 
-## Editing
+I'm currently open to AI/ML and software development internship opportunities in Indonesia.
 
-- Change colors and spacing only through the variables at the top of `assets/styles.css`.
-- Style text with the named classes (`heading-3`, `body-3`, `caption-4`) instead of loose sizes.
-- Keep new copy free of hyphens and avoid single words alone on the last line.
+## Portfolio Sections
 
-## Adding your photo
+- **About** — Introduction and professional background.
+- **Experience** — My professional and academic experience.
+- **Projects** — Selected projects and technical work.
+- **Skills** — Programming languages, tools, and technologies.
+- **Process** — My approach to building and developing projects.
+- **FAQ** — Frequently asked questions.
 
-In `index.html`, find the comment inside `.portrait-frame` and replace the `NL` monogram with:
+## Featured Projects
 
-```html
-<img src="assets/photo.jpg" alt="Portrait of Nicholas Leonid" />
+Some of my projects include:
+
+- **Academic GPA Predictor** — Machine learning project focused on academic performance prediction.
+- **ASL Detection** — Computer vision project for American Sign Language detection.
+- **Facial Emotion Recognition** — Machine learning research and emotion recognition.
+- **HealthFlow App** — Fullstack application project.
+- **Indonesian Text Summarizer** — Natural language processing project for Indonesian text summarization.
+
+Explore the portfolio for more details and project links.
+
+## Tech Stack
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+
+**AI & Machine Learning**
+- Python
+- Machine Learning
+- Computer Vision
+- Natural Language Processing
+
+## Project Structure
+
+```text
+portfolio/
+├── index.html
+├── 404.html
+├── README.md
+├── robots.txt
+└── assets/
+    ├── favicon.svg
+    ├── main.js
+    ├── styles.css
+    ├── og.png
+    └── Nicholas Leonid CV.pdf
 ```
 
-A 4 by 5 portrait crop works best.
+## Getting Started
 
-## Pastel card accents
+This is a static website, so no installation or build process is necessary.
 
-The colored top edge on project cards comes from the `.tone-*` rules in `assets/styles.css`. Delete those five rules to return to plain, evenly bordered cards.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/nicholasleonid2006/portfolio.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd portfolio
+   ```
+
+3. Open `index.html` in your browser.
+
+## Deployment
+
+This portfolio can be deployed using GitHub Pages.
+
+1. Open the repository on GitHub.
+2. Navigate to **Settings → Pages**.
+3. Under Build and deployment, select **Deploy from a branch**.
+4. Select the `main` branch and `/ (root)` directory.
+5. Click **Save**.
+
+The website will be published through GitHub Pages.
+
+The project can also be deployed using Vercel or Netlify without a build command.
+
+## Customization
+
+- Update website content directly in `index.html`.
+- Modify colors, typography, spacing, and layouts in `assets/styles.css`.
+- Update animations and interactive features in `assets/main.js`.
+- Replace `assets/Nicholas Leonid CV.pdf` to update the downloadable CV.
+- Replace `assets/og.png` to update the social sharing preview.
+- Update `assets/favicon.svg` to change the website favicon.
+
+## Contact
+
+- **GitHub:** [nicholasleonid2006](https://github.com/nicholasleonid2006)
+- **LinkedIn:** [Nicholas Leonid](https://www.linkedin.com/in/nicholas-leonid-361789326)
+- **Email:** nicholasleonid@gmail.com
+
+---
+
+Built by Nicholas Leonid.
